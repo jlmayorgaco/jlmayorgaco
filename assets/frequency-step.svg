@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="1000" height="390" role="img">
+  <title>OpenFreqBench | Time to the first reading below 59.46 Hz</title>
+  <desc>Trial 1. The simulated frequency drops at 527 ms. ZCD crosses the threshold at 537 ms and IpDFT at 544 ms.</desc>
+  <metadata>Source: https://github.com/jlmayorgaco/jlmayorgaco-me/blob/7801a7c3c1d3bc96ba13dae7ece4295c0b4a7607/src/data/openfreqbench-step.csv | 500–580 ms</metadata>
+  <rect x="0" y="0" width="1000" height="390" fill="#1a272c" rx="10" />
+  <rect x="0" y="0" width="1000" height="64" fill="#e6ece9" rx="10" />
+  <rect x="0" y="48" width="1000" height="16" fill="#e6ece9" />
+  <path d="M0 64 H1000" stroke="#0b181e" stroke-width="2" fill="none" />
+  <path d="M0 65.5 H1000" stroke="#405154" stroke-width="1" fill="none" />
+  <rect x="0.75" y="0.75" width="998.5" height="388.5" fill="none" rx="10" stroke="#768888" stroke-width="1.5" />
+  <path d="M0 14 H6 L10 2 L17 25 L22 10 L25 14 H33" stroke="#167464" stroke-width="3.2" fill="none" stroke-linejoin="round" transform="translate(27 18.22) scale(1.06)" />
+  <text x="68.34" y="38.36" fill="#17292d" font-size="18.02" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" text-anchor="start" letter-spacing="1.3250000000000002">JLMT LAB</text>
+  <path d="M184.94 19.2 V44.8" stroke="#a4b4b3" stroke-width="1.5" fill="none" />
+  <text x="200.84" y="38.36" fill="#17292d" font-size="20.14" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" text-anchor="start">OpenFreqBench</text>
+  <text x="973" y="37.3" fill="#43595d" font-size="15.9" font-family="Consolas, 'Liberation Mono', monospace" font-weight="600" text-anchor="end" letter-spacing="1.06">SIMULATION   /   TRIAL 01</text>
+  <path d="M280 91V363" stroke="#3b4c50" stroke-width="1.4" fill="none" />
+  <text x="28" y="165" fill="#f4f7f4" font-size="95" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" text-anchor="start" letter-spacing="-4">7</text>
+  <text x="88" y="164" fill="#f4f7f4" font-size="49" font-family="'Segoe UI', Arial, sans-serif" font-weight="500" text-anchor="start">ms</text>
+  <text x="31" y="201" fill="#b6c8cb" font-size="21" font-family="'Segoe UI', Arial, sans-serif" font-weight="500" text-anchor="start">between crossings</text>
+  <path d="M31 228H249" stroke="#3b4c50" stroke-width="1.1" fill="none" />
+  <path d="M31 260h22" stroke="#e1e8e8" stroke-width="2" fill="none" stroke-dasharray="5 3" />
+  <text x="66" y="267" fill="#e1e8e8" font-size="19" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" text-anchor="start">Step</text>
+  <text x="248" y="267" fill="#f4f7f4" font-size="20" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="end">527 ms</text>
+  <path d="M31 302h22" stroke="#54d8c3" stroke-width="2" fill="none" />
+  <rect x="37" y="297" width="10" height="10" fill="#54d8c3" rx="1" />
+  <text x="66" y="309" fill="#54d8c3" font-size="19" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" text-anchor="start">ZCD</text>
+  <text x="248" y="309" fill="#f4f7f4" font-size="20" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="end">537 ms</text>
+  <path d="M31 344h22" stroke="#ffb26e" stroke-width="2" fill="none" />
+  <circle cx="42" cy="344" r="5.3" fill="#ffb26e" />
+  <text x="66" y="351" fill="#ffb26e" font-size="19" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" text-anchor="start">IpDFT</text>
+  <text x="248" y="351" fill="#f4f7f4" font-size="20" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="end">544 ms</text>
+  <rect x="366" y="104" width="574" height="225" fill="#141f24" stroke="#3b4c50" stroke-width="1" />
+  <path d="M401.88 104V329" stroke="#28373d" stroke-width="0.9" fill="none" />
+  <path d="M437.75 104V329" stroke="#354449" stroke-width="0.9" fill="none" />
+  <path d="M473.62 104V329" stroke="#28373d" stroke-width="0.9" fill="none" />
+  <path d="M509.5 104V329" stroke="#354449" stroke-width="0.9" fill="none" />
+  <path d="M545.38 104V329" stroke="#28373d" stroke-width="0.9" fill="none" />
+  <path d="M581.25 104V329" stroke="#354449" stroke-width="0.9" fill="none" />
+  <path d="M617.12 104V329" stroke="#28373d" stroke-width="0.9" fill="none" />
+  <path d="M653.0 104V329" stroke="#354449" stroke-width="0.9" fill="none" />
+  <path d="M688.88 104V329" stroke="#28373d" stroke-width="0.9" fill="none" />
+  <path d="M724.75 104V329" stroke="#354449" stroke-width="0.9" fill="none" />
+  <path d="M760.62 104V329" stroke="#28373d" stroke-width="0.9" fill="none" />
+  <path d="M796.5 104V329" stroke="#354449" stroke-width="0.9" fill="none" />
+  <path d="M832.38 104V329" stroke="#28373d" stroke-width="0.9" fill="none" />
+  <path d="M868.25 104V329" stroke="#354449" stroke-width="0.9" fill="none" />
+  <path d="M904.12 104V329" stroke="#28373d" stroke-width="0.9" fill="none" />
+  <path d="M366 314.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 299.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 284.0H940" stroke="#3a4a4e" stroke-width="0.85" fill="none" />
+  <path d="M366 269.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 254.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 239.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 224.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 209.0H940" stroke="#3a4a4e" stroke-width="0.85" fill="none" />
+  <path d="M366 194.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 179.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 164.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 149.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <path d="M366 134.0H940" stroke="#3a4a4e" stroke-width="0.85" fill="none" />
+  <path d="M366 119.0H940" stroke="#27353b" stroke-width="0.85" fill="none" />
+  <rect x="631.48" y="104" width="50.22000000000003" height="225" fill="#9cbfb9" opacity="0.13" />
+  <path d="M631.48 104 V329" stroke="#54d8c3" stroke-width="1.2" fill="none" opacity="0.67" stroke-dasharray="2 3" />
+  <path d="M681.7 104 V329" stroke="#ffb26e" stroke-width="1.2" fill="none" opacity="0.67" stroke-dasharray="2 3" />
+  <path d="M366 215.0H940" stroke="#d1dedb" stroke-width="1.4" fill="none" stroke-dasharray="3 4" opacity=".83" />
+  <text x="356" y="139.0" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="end">60.0</text>
+  <text x="356" y="220.0" fill="#f4f7f4" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="end">59.46</text>
+  <text x="356" y="289.0" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="end">59.0</text>
+  <text x="356" y="105" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="end">Hz</text>
+  <path d="M366.0 329v5" stroke="#7d959b" stroke-width="1" fill="none" />
+  <text x="366.0" y="357" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="middle">500</text>
+  <path d="M509.5 329v5" stroke="#7d959b" stroke-width="1" fill="none" />
+  <text x="509.5" y="357" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="middle">520</text>
+  <path d="M653.0 329v5" stroke="#7d959b" stroke-width="1" fill="none" />
+  <text x="653.0" y="357" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="middle">540</text>
+  <path d="M796.5 329v5" stroke="#7d959b" stroke-width="1" fill="none" />
+  <text x="796.5" y="357" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="middle">560</text>
+  <path d="M940.0 329v5" stroke="#7d959b" stroke-width="1" fill="none" />
+  <text x="940.0" y="357" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="middle">580</text>
+  <text x="987" y="357" fill="#b6c8cb" font-size="17" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="end">ms</text>
+  <path d="M366.0 134.0 H559.73 V297.6 H940" stroke="#e1e8e8" stroke-width="2.15" fill="none" stroke-dasharray="7 5" />
+  <path d="M366.0 137.03 H394.7 V133.62 H516.67 V131.59 H631.48 V232.4 H753.45 V298.85 H875.42 V292.87 H940" stroke="#54d8c3" stroke-width="3.6" fill="none" stroke-linejoin="round" />
+  <path d="M366.0 133.57 L373.18 133.93 L380.35 134.39 L387.52 134.6 L394.7 134.32 L401.88 133.63 L409.05 132.82 L416.23 132.28 L423.4 132.24 L430.57 132.71 L437.75 133.41 L444.93 133.95 L452.1 134.02 L459.27 133.6 L466.45 132.89 L473.62 132.28 L480.8 132.09 L487.98 132.42 L495.15 133.08 L502.32 133.73 L509.5 134.05 L516.67 133.9 L523.85 133.43 L531.02 133.0 L538.2 132.93 L545.38 133.41 L552.55 134.3 L559.73 135.25 L566.9 135.89 L574.08 135.98 L581.25 135.67 L588.42 135.4 L595.6 135.8 L602.77 137.31 L609.95 140.02 L617.12 143.65 L624.3 147.72 L631.48 151.98 L638.65 156.64 L645.83 162.42 L653.0 170.25 L660.17 180.78 L667.35 193.93 L674.52 208.75 L681.7 223.75 L688.88 237.45 L696.05 248.98 L703.23 258.38 L710.4 266.4 L717.58 274.0 L724.75 281.72 L731.92 289.22 L739.1 295.51 L746.27 299.38 L753.45 300.21 L760.62 298.36 L767.8 295.25 L774.98 292.72 L782.15 292.24 L789.33 294.15 L796.5 297.5 L803.67 300.55 L810.85 301.71 L818.02 300.4 L825.2 297.29 L832.38 293.99 L839.55 292.26 L846.73 293.02 L853.9 295.89 L861.08 299.38 L868.25 301.68 L875.42 301.61 L882.6 299.18 L889.77 295.64 L896.95 292.79 L904.12 292.08 L911.3 293.81 L918.48 296.99 L925.65 299.88 L932.83 300.91 L940.0 299.49" stroke="#ffb26e" stroke-width="3.6" fill="none" stroke-linejoin="round" />
+  <rect x="624.98" y="225.9" width="13.0" height="13.0" fill="#54d8c3" stroke="#141f24" stroke-width="2" rx="1" />
+  <circle cx="681.7" cy="223.75" r="6.5" fill="#ffb26e" stroke="#141f24" stroke-width="2" />
+  <path d="M631.48 100 v-9 M631.48 95 H681.7 M681.7 100 v-9" stroke="#b6c8cb" stroke-width="1.5" fill="none" />
+  <text x="656.59" y="87" fill="#f4f7f4" font-size="16" font-family="Consolas, 'Liberation Mono', monospace" font-weight="500" text-anchor="middle">7 ms</text>
+</svg>
